@@ -10,7 +10,6 @@ Project skeleton for HotBox Analytics, a pizza delivery analytics and dashboard 
 - `data/processed/`: Contains the cleaned and processed datasets (e.g., `pizza_data_cleaned.csv`).
 - `notebooks/`: Contains the exploratory data analysis notebook (`hotbox_eda.ipynb`).
 - `dashboard/`: Contains the Tableau workbook (`HotBox-Pizza Delivery Analytics.twb`).
-- `assets/`: Directory for dashboard screenshots and other related images.
 - `requirements.txt`: Python dependencies needed to run the notebook and dashboard.
 
 ## Quick Start
