@@ -1,5 +1,7 @@
 # HotBox Analytics: Pizza Delivery Dashboard
 
+**Live Dashboard:** [View on Tableau Public](https://public.tableau.com/views/HOTBOX/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
 Project skeleton for HotBox Analytics, a pizza delivery analytics and dashboard project. This project involves comprehensive data cleaning, exploratory data analysis, and the preparation of a pizza delivery dataset for further dashboard creation.
 
 ## Project Structure
@@ -7,7 +9,7 @@ Project skeleton for HotBox Analytics, a pizza delivery analytics and dashboard 
 - `data/raw/`: Contains the raw source CSV files.
 - `data/processed/`: Contains the cleaned and processed datasets (e.g., `pizza_data_cleaned.csv`).
 - `notebooks/`: Contains the exploratory data analysis notebook (`hotbox_eda.ipynb`).
-- `dashboard/`: Directory reserved for the Streamlit or Power BI application entrypoint.
+- `dashboard/`: Contains the Tableau workbook (`HotBox-Pizza Delivery Analytics.twb`).
 - `assets/`: Directory for dashboard screenshots and other related images.
 - `requirements.txt`: Python dependencies needed to run the notebook and dashboard.
 
@@ -29,10 +31,8 @@ Project skeleton for HotBox Analytics, a pizza delivery analytics and dashboard 
    jupyter lab notebooks/hotbox_eda.ipynb
    ```
 
-4. Run the dashboard application (if a Streamlit app is added):
-   ```bash
-   streamlit run dashboard/app.py
-   ```
+4. View the interactive dashboard:
+   The completed dashboard is available online. [Click here to view it on Tableau Public](https://public.tableau.com/views/HOTBOX/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link).
 
 ## Key Insights
 
@@ -48,4 +48,4 @@ Based on the initial Exploratory Data Analysis:
 ## Notes
 
 - Replace the sample CSV headers with actual schema if needed.
-- Add your Streamlit or other dashboard files under the `dashboard/` directory.
+- The Tableau workbook is provided in the `dashboard/` directory.
